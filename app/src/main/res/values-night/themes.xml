@@ -1,0 +1,14 @@
+<resources>
+    <style name="Base.Theme.MobileDevProject" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/true_black</item>
+        <item name="android:statusBarColor">@color/true_black</item>
+
+        <item name="colorPrimary">@color/ai_accent</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <item name="colorSurface">@color/card_gray</item>
+        <item name="colorOnSurface">@color/white</item>
+    </style>
+
+    <style name="Theme.MobileDevProject" parent="Base.Theme.MobileDevProject" />
+</resources>

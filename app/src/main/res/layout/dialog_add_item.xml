@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <EditText
+        android:id="@+id/dialogTitleEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Title (e.g., Mobile Development)"
+        android:textColor="@color/white"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/dialogSubtitleEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Subtitle (e.g., Room &amp; Retrofit Study)"
+        android:textColor="@color/white"
+        android:layout_marginBottom="16dp"/>
+
+    <RadioGroup
+        android:id="@+id/dialogTypeGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:checkedButton="@id/radioCourse">
+
+        <RadioButton
+            android:id="@+id/radioCourse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Course"
+            android:textColor="@color/white"
+            android:layout_marginRight="24dp"/>
+
+        <RadioButton
+            android:id="@+id/radioProject"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Project"
+            android:textColor="@color/white"/>
+    </RadioGroup>
+</LinearLayout>
